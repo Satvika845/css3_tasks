@@ -1,0 +1,15 @@
+.card {
+    width: 200px;
+    height: 200px;
+    background-color: darkolivegreen;
+    text-align: center;
+
+}
+
+.card:hover {
+    width: 250px;
+    height: 250px;
+    transition-timing-function: ease-in;
+    transition-duration: 3s;
+    background-color: darkslateblue;
+}

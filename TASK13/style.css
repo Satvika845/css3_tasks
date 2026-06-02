@@ -1,0 +1,38 @@
+.btn {
+    background-color: green;
+    cursor: pointer;
+    text-align: center;
+    width: 60px;
+    height: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.btn:hover {
+    background-color: red;
+    cursor: pointer;
+
+}
+
+.details {
+    background-color: rgb(206, 157, 157);
+    padding: 30px;
+    margin: 10px;
+    width: 200px;
+    animation-name: fades;
+    animation-duration: 2s;
+    animation-timing-function: ease;
+}
+
+
+
+@keyframes fades {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

@@ -1,0 +1,28 @@
+.traffic {
+    border-radius: 50%;
+    animation-duration: 2s;
+    animation-name: signal;
+    animation-iteration-count: infinite;
+    width: 150px;
+    height: 100px;
+    background-color: cornflowerblue;
+    animation-timing-function: linear;
+}
+
+@keyframes signal {
+
+    0%,
+    30% {
+        background-color: red;
+    }
+
+    31%,
+    65% {
+        background-color: green;
+    }
+
+    66%,
+    100% {
+        background-color: yellow;
+    }
+}

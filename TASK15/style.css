@@ -1,0 +1,29 @@
+.btn {
+    background-color: green;
+}
+
+@media (max-width: 768px) {
+    .btn {
+        width: 80%;
+        font-size: 14px;
+        background-color: blueviolet;
+    }
+
+    .image:hover {
+        transform: scale(1.1);
+    }
+}
+
+
+@media (max-width: 480px) {
+    .btn {
+        width: 100%;
+        font-size: 13px;
+        padding: 10px;
+        background-color: blue;
+    }
+
+    .image:hover {
+        transform: scale(1.05);
+    }
+}

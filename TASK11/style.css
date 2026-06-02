@@ -1,0 +1,25 @@
+.greet {
+    text-align: center;
+    color: orange;
+    animation: bounce;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+    animation-duration: 1s;
+    animation-direction: alternate;
+
+
+
+}
+
+@keyframes bounce {
+    from {
+        transform: translate(0px, 0px);
+    }
+
+    to {
+        transform: translate(0px, 100px);
+    }
+
+
+}

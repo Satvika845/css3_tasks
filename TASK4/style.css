@@ -1,0 +1,42 @@
+.header {
+    text-align: start;
+    background-color: cadetblue;
+    width: 550px;
+    margin: 25px;
+
+
+}
+
+.sidebar {
+    background-color: coral;
+    width: 250px;
+    font-size: 30px;
+
+
+
+    margin: 25px;
+}
+
+.content {
+    background-color: coral;
+    padding: 15px;
+    width: 250px;
+    margin: 25px;
+
+}
+
+.card {
+    background-color: cadetblue;
+    width: 150px;
+
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+}

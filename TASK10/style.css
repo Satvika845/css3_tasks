@@ -1,0 +1,17 @@
+.ball {
+    background-color: rgb(84, 59, 107);
+    border-radius: 100%;
+    width: 100px;
+    height: 100px;
+    animation: movingball 1s ease 0s infinite alternate;
+}
+
+@keyframes movingball {
+    from {
+        transform: translate(0px, 0px);
+    }
+
+    to {
+        transform: translate(300px, 0px);
+    }
+}

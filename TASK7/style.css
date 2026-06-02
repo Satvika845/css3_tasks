@@ -1,0 +1,16 @@
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    background-color: crimson;
+    font-size: 20px;
+
+    padding: 30px;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+    font-size: 30px;
+    color: greenyellow;
+    transition-timing-function: ease;
+}

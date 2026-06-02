@@ -1,0 +1,79 @@
+/*responsive navigation bar*/
+@media all and (max-width:768px) {
+    .navbar {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .navbar a {
+        display: block;
+        padding: 3px;
+        background-color: red;
+        margin: 2px;
+        color: white;
+    }
+}
+
+@media all and (min-width:769px) {
+    .navbar {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+        background-color: rgb(114, 27, 27);
+        height: 40;
+        padding: 8px;
+    }
+
+    .navbar a {
+        padding: 13px;
+        margin: 2px;
+        font-size: 20px;
+        color: white;
+    }
+}
+
+/*Responsive Student Profile Task*/
+.studentcard {
+    padding: 10px;
+    background-color: rgb(175, 76, 76);
+    border-radius: 10px;
+    display: flex
+}
+
+.studentcard img {
+    width: 200px;
+    height: 200px;
+    margin: 8px;
+}
+
+.studentdetails {
+    background-color: rgb(160, 2, 2);
+    border-radius: 10px;
+    margin: 8px;
+}
+
+@media all and (max-width:450px) {
+    .studentcard {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .studentdetails {
+        width: 100%;
+        padding-left: 10px;
+    }
+}
+
+@media all and (min-width:451px) {
+    .studentcard {
+        flex-direction: row;
+        max-width: max-content;
+    }
+
+    .studentdetails {
+        padding: 0px 20px 0px 20px;
+    }
+}
+
+/*Responsive Gallery*/

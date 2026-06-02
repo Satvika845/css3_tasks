@@ -1,0 +1,12 @@
+.image {
+    width: 200px;
+    height: 200px;
+
+}
+
+
+.image:hover {
+    transition-timing-function: ease;
+    transform: scale(1.2);
+    transition-duration: 3s;
+}
